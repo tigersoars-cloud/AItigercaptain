@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* AI범선장 Custom Theme - Dark Only */
+:root {
+  --background: #07080A;
+  --foreground: #F5F0E8;
+  --card: rgba(255, 255, 255, 0.05);
+  --card-foreground: #F5F0E8;
+  --popover: #0D0E12;
+  --popover-foreground: #F5F0E8;
+  --primary: #D4A843;
+  --primary-foreground: #07080A;
+  --secondary: rgba(255, 255, 255, 0.08);
+  --secondary-foreground: #F5F0E8;
+  --muted: rgba(255, 255, 255, 0.05);
+  --muted-foreground: rgba(245, 240, 232, 0.6);
+  --accent: #C96A0A;
+  --accent-foreground: #F5F0E8;
+  --destructive: #dc2626;
+  --destructive-foreground: #F5F0E8;
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.08);
+  --ring: #D4A843;
+  --chart-1: #D4A843;
+  --chart-2: #C96A0A;
+  --chart-3: #0F2A5E;
+  --chart-4: #F5F0E8;
+  --chart-5: rgba(212, 168, 67, 0.5);
+  --radius: 0.75rem;
+  --gold: #D4A843;
+  --amber: #C96A0A;
+  --navy: #0F2A5E;
+}
+
+@theme inline {
+  --font-sans: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-gold: var(--gold);
+  --color-amber: var(--amber);
+  --color-navy: var(--navy);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
